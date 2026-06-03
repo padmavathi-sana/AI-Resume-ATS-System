@@ -4,3 +4,4 @@ matplotlib
 scikit-learn
 pdfplumber
 PyPDF2
+numpy
